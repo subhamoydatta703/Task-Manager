@@ -10,6 +10,8 @@ app.use(express.json());
 
 const port = process.env.PORT || 3000 
 
+app.use("/api/tasks", require("./routes/taskRoutes"));
+
 app.listen(port, () => {
     console.log(`Server is running on port ${port}`);
 });
